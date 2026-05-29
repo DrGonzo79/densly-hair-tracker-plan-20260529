@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Densly — Follicle Density Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="logo">Densly</div><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Treatment outcome platform for the $50B hair-loss market</p>
+        <h1>Stop guessing if your hair-loss treatment is working.</h1>
+        <p class="lede">Densly turns three standardized monthly selfies — front, crown, and sides — into density scores, heatmaps, and doctor-ready progress reports.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View sample dashboard</a><a class="button ghost" href="#offer">See offer ladder</a></div>
+      </div>
+      <div class="phone-card">
+        <div class="phone-top">Monthly Capture · May</div>
+        <div class="capture-grid"><span>Front ✓</span><span>Crown ✓</span><span>Sides ✓</span></div>
+        <div class="heatmap" aria-label="density heatmap visual"><i></i><i></i><i></i><i></i><i></i></div>
+        <p><strong>Crown +12%</strong> since baseline · Temples flat · Confidence 91%</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <article><strong>823K</strong><span>keyword volume shown for hair-loss treatment</span></article>
+      <article><strong>+809%</strong><span>growth signal on the public idea page</span></article>
+      <article><strong>9/10</strong><span>opportunity, problem, and why-now scores</span></article>
+      <article><strong>$1M-$10M</strong><span>ARR potential range from public research</span></article>
+    </section>
+
+    <section id="dashboard" class="panel">
+      <div class="section-head"><p class="eyebrow">Sample dashboard</p><h2>Alex M. · Month 6 minoxidil track</h2></div>
+      <div class="dashboard">
+        <div class="chart-card">
+          <h3>Zone density trend</h3>
+          <svg viewBox="0 0 520 260" role="img" aria-label="density trend chart">
+            <line x1="40" y1="220" x2="500" y2="220"/><line x1="40" y1="30" x2="40" y2="220"/>
+            <polyline class="crown" points="45,185 130,176 215,158 300,142 385,128 480,110"/>
+            <polyline class="temples" points="45,150 130,152 215,149 300,151 385,150 480,148"/>
+            <polyline class="front" points="45,170 130,164 215,161 300,153 385,145 480,137"/>
+          </svg>
+          <div class="legend"><span class="dot crown-dot"></span>Crown +12% <span class="dot temple-dot"></span>Temples +1% <span class="dot front-dot"></span>Front +7%</div>
+        </div>
+        <div class="workflow-card">
+          <h3>This month's workflow</h3>
+          <ol>
+            <li>Retake rejected side photo — lighting too harsh.</li>
+            <li>Confirm treatment adherence: missed 3 days.</li>
+            <li>Generate PDF for dermatologist follow-up.</li>
+          </ol>
+          <button id="generateReport">Generate sample report</button>
+          <p id="reportStatus" class="status">Ready to generate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <article class="panel"><p class="eyebrow">ICP</p><h2>Treatment-active trackers</h2><p>Users already spending money and taking monthly photos. They are not browsing; they are deciding whether to continue, switch, or escalate care.</p></article>
+      <article class="panel"><p class="eyebrow">Moat</p><h2>Repeatability before heatmaps</h2><p>The defensible layer is capture QA, model-versioned longitudinal measurements, privacy, and trust — not a commodity image filter.</p></article>
+    </section>
+
+    <section id="offer" class="panel">
+      <div class="section-head"><p class="eyebrow">Offer ladder</p><h2>From free baseline to clinic workflow</h2></div>
+      <div class="pricing">
+        <article><h3>Quiz + Baseline</h3><strong>Free</strong><p>Hair-loss stage quiz and first guided capture.</p></article>
+        <article><h3>Basic Tracker</h3><strong>$5/mo</strong><p>Standardized selfie timeline and basic density scores.</p></article>
+        <article class="featured"><h3>Pro Proof Pack</h3><strong>$15/mo</strong><p>Heatmaps, trend alerts, and doctor-ready PDF reports.</p></article>
+        <article><h3>Clinic Pilot</h3><strong>$199+</strong><p>White-labeled follow-up dashboard for post-procedure retention.</p></article>
+      </div>
+    </section>
+
+    <section class="panel roadmap"><p class="eyebrow">30/60/90</p><h2>Execution gates</h2><div><b>30 days:</b> repeatable capture engine. <b>60 days:</b> paid Pro reports. <b>90 days:</b> two clinic pilots.</div></section>
+  </main>
+
+  <footer>Built as a public GitHub build plan. Educational prototype; not medical advice.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
